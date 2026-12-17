@@ -281,3 +281,15 @@ details p { margin-top: 10px; color: var(--ink-soft); max-width: 60ch; }
 .row-ph { display: block; width: 96px; height: 72px; border-radius: 10px; background: linear-gradient(135deg, var(--coral), var(--plum)); flex: none; }
 
 
+
+/* Gimnasio infantil (17/12): actividades por edad */
+.tile-age { position: absolute; top: 18px; left: 18px; z-index: 1; display: inline-block; padding: 7px 13px; border-radius: 999px; background: #F2C500; color: #3A0A22; font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; box-shadow: 0 6px 16px -8px rgba(0,0,0,.5); }
+.class-tile { aspect-ratio: 4 / 4.4; }
+.row-age { display: grid; place-items: center; width: 96px; min-height: 64px; padding: 8px 6px; border-radius: 14px; background: #FFF7CC; color: #8A1550; font-size: 13px; font-weight: 800; line-height: 1.2; text-align: center; box-shadow: inset 0 0 0 1.5px #F2C500; flex: none; }
+.age-inline { display: none; }
+.spots.warn { color: #8A5A00; }
+.spots.warn .bar i { background: #F2C500; }
+@media (max-width: 720px) {
+  .slot .row-age { display: none; }
+  .age-inline { display: inline; font-weight: 700; color: #8A1550; }
+}

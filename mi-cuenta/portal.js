@@ -1,37 +1,37 @@
 const ALUMNAS = {
   "30111222": {
-    nombre: "Lucía Molina",
-    iniciales: "LM",
-    plan: "Plan 8 clases por mes",
+    nombre: "Familia Molina",
+    iniciales: "FM",
+    plan: "Sofía, 4 años · Psicomotricidad (3 a 5 años)",
     hechas: 3,
     cupo: 8,
     cuota: { mes: "noviembre", monto: "$18.000", vence: "10/12", detalle: "Pagada", estado: "al-dia", nota: "La de diciembre vence el 10/12." },
     reservas: [
-      { dia: "Lunes", hora: "19:00", nombre: "Musculación", profe: "Profe Ana" },
-      { dia: "Sábado", hora: "10:00", nombre: "Coreo grupal", profe: "Profe Ana" }
+      { dia: "Lunes", hora: "17:15", nombre: "Psicomotricidad", profe: "3 a 5 años · Profes a cargo" },
+      { dia: "Miércoles", hora: "17:15", nombre: "Psicomotricidad", profe: "3 a 5 años · Profes a cargo" }
     ]
   },
   "30222333": {
-    nombre: "Marina López",
-    iniciales: "ML",
-    plan: "Plan 8 clases por mes",
+    nombre: "Familia López",
+    iniciales: "FL",
+    plan: "Benja, 7 años · Gimnasia infantil (6 a 10 años)",
     hechas: 5,
     cupo: 8,
     cuota: { mes: "noviembre", monto: "$18.000", vence: "15/11", detalle: "Vence el 15/11", estado: "vence-pronto" },
     reservas: [
-      { dia: "Miércoles", hora: "19:00", nombre: "Musculación", profe: "Profe Ana" },
-      { dia: "Jueves", hora: "19:00", nombre: "Funcional con ritmo", profe: "Profesora a cargo" }
+      { dia: "Lunes", hora: "18:00", nombre: "Gimnasia infantil", profe: "6 a 10 años · Profes a cargo" },
+      { dia: "Jueves", hora: "18:15", nombre: "Gimnasia infantil", profe: "6 a 10 años · Profes a cargo" }
     ]
   },
   "30333444": {
-    nombre: "Carla Gómez",
-    iniciales: "CG",
-    plan: "Plan 8 clases por mes",
+    nombre: "Familia Gómez",
+    iniciales: "FG",
+    plan: "Emma, 2 años · Estimulación temprana (1 a 3 años)",
     hechas: 8,
     cupo: 8,
     cuota: { mes: "noviembre", monto: "$18.000", vence: "05/11", detalle: "Venció el 5/11", estado: "vencida" },
     reservas: [
-      { dia: "Lunes", hora: "20:15", nombre: "Entrenamiento funcional", profe: "Profesora a cargo" }
+      { dia: "Viernes", hora: "16:30", nombre: "Estimulación temprana", profe: "1 a 3 años · Profes a cargo" }
     ]
   }
 };
@@ -84,7 +84,7 @@ function renderAccount(dni) {
       <div class="account-actions"><button class="btn-text" type="button" id="btn-salir">Cambiar DNI</button></div>
     </div>
     <div class="stat">
-      <p class="stat-label">Clases de este mes</p>
+      <p class="stat-label">Clases de tu hijo/a este mes</p>
       <p class="stat-value">Te quedan <b>${left}</b> de ${alumna.cupo}</p>
       <div class="meter" aria-hidden="true"><i style="width:${used}%"></i></div>
     </div>
@@ -97,11 +97,11 @@ function renderAccount(dni) {
       <span class="${b.cls}">${b.txt}</span>
     </div>
     <div class="reservas">
-      <h2>Próximas clases</h2>
+      <h2>Próximas clases de tu hijo/a</h2>
       ${reservas}
     </div>
     ${payBtn}
-    <p class="fine-print">Usuaria de ejemplo. El pago es una simulación: no se cobra nada.</p>
+    <p class="fine-print">Familia de ejemplo. Montos y planes de ejemplo. El pago es una simulación: no se cobra nada.</p>
   `;
   document.body.classList.add("logged-in");
   $("pago-titulo").textContent = `Cuota de ${alumna.cuota.mes}`;
